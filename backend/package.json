@@ -1,0 +1,12 @@
+{
+  "name": "dropshipping",
+  "version": "1.0.0",
+  "description": "Shringaar - make u beautiful",
+  "license": "ISC",
+  "author": "Arti",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
